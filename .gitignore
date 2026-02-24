@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# State
+state.json
+
+# Rust/WASM build artifacts
+target/
+*.wasm
+
+# OS
+.DS_Store

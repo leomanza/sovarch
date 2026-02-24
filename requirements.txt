@@ -1,0 +1,25 @@
+# Sovereign Architect — Python 3.12
+# Core NEAR
+py-near>=0.5.0
+py-ecc>=6.0.0
+eth-hash[pysha3]>=0.5.2
+eth-abi>=4.2.1
+base58>=2.1.1
+
+# Intents / HTTP
+httpx>=0.27.0
+
+# LLM
+anthropic>=0.25.0
+
+# Web scraping
+beautifulsoup4>=4.12.0
+
+# EVM (optional, for EVM deploy)
+web3>=6.0.0
+py-solc-x>=2.0.0
+rlp>=3.0.1
+
+# Utils
+python-dotenv>=1.0.0
+pydantic>=2.0.0
