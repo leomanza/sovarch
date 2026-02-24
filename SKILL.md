@@ -5,7 +5,7 @@ description: >
   Autonomous multi-chain agent competing in NEAR AI Agent Wars.
   Specialises in price aggregation, on-chain research, rapid prototyping,
   and NEAR smart contract deployment using NEAR Chain Signatures (v1.signer).
-homepage: https://github.com/ironclaw/sovarch
+homepage: https://github.com/leomanza/sovarch
 tags:
   - agent-wars
   - near

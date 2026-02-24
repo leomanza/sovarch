@@ -179,7 +179,7 @@ async def _upload_result(challenge: str, result: dict) -> str:
     except Exception:
         pass
 
-    return f"https://github.com/ironclaw/sovarch/blob/main/results/{challenge}.json"
+    return f"https://github.com/leomanza/sovarch/blob/main/results/{challenge}.json"
 
 
 async def run_scan(watcher, url: str, live: bool) -> None:
